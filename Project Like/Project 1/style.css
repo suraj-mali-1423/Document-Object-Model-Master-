@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #f0f0f0;
+}
+
+.container {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.Main-Div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.Main-Div input {
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    
+}
+.search-box {
+  width: 100%;
+  max-width: 300px;
+  height: 20px;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.card {
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.bg-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.H1{
+    font-weight: 600;
+    color: black;
+}
+.card-content {
+  padding: 15px;
+}

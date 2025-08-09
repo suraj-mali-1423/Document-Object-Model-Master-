@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fugaz One Static";
+}
+body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+}
+
+form{
+    width: 350px;
+    height: 450px;
+    justify-content: center;
+    display:  flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    background-color: #ccc;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.H2{
+    
+    margin-bottom: 40px;
+}
+.form-common{
+    width: 250px;
+     padding: 10px 15px;
+     font-weight: 700;
+     font-size: 16px;
+     color: #333;
+     border: 1px solid #ccc;
+     border-radius: 10px;
+     margin-bottom: 1.3rem;
+}
+
+#form-select {
+  width: 250px;
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #333;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+#form-select:focus {
+  border-color: #000000;
+  color: rgb(0, 0, 0);
+  outline: none;
+}
+
+#form-select option[disabled] {
+  color: #888;
+}
+
+#form-btn{
+    padding: 10px 15px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: blueviolet;
+    color: white;
+    margin-top: 15px;
+    text-align: center;
+}
